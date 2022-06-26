@@ -1,1 +1,18 @@
-Welcome to the CalculatorApp wiki!
+# What is a Calculator
+An App used for making mathematical calculations, in all levels of Difficulty.
+
+## Advantages of a calculator App
+* It makes calculation less tedious
+* Quick and fast results
+* It is easy to Access
+
+***
+
+# HOW TO USE THE CALCULATOR APP
+## For Android phone users
+
+1. Visit the app playstore
+2. Search for "calculator"
+3. Download and install app into your device
+4. Locate the installed app on your device and click to open
+5.
