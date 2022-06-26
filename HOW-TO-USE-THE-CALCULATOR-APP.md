@@ -1,4 +1,4 @@
-# HOW TO USE THE CALCULATOR APP
+
 ## For Android phone users
 
 1. Visit the app playstore
